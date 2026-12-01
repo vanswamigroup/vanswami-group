@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Vanswami builds websites, automation and IT solutions for growing businesses in India and worldwide.">
+<meta name="color-scheme" content="dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 30 30%27%3E%3Cpath d=%27M3 5l12 21L27 5%27 fill=%27none%27 stroke=%27%2322d3ee%27 stroke-width=%273.5%27 stroke-linejoin=%27round%27 stroke-linecap=%27round%27/%3E%3C/svg%3E">
+<title>Vanswami | Digital and IT Solutions</title>
+<style>
+:root{--bg:#070b16;--panel:#0e1526;--line:#1d2a47;--text:#e8eefc;--muted:#93a3c4;--cyan:#22d3ee;--violet:#8b5cf6;--pink:#f472b6}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.mono{font-family:ui-monospace,"SF Mono",Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:var(--cyan)}
+header{position:sticky;top:0;z-index:20;background:rgba(7,11,22,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.18em;font-size:18px}
+nav{display:flex;gap:22px;font-size:14px;color:var(--muted)}
+nav a{text-decoration:none}nav a:hover{color:var(--cyan)}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 15px inherit;font-family:inherit;color:#04121a;background:linear-gradient(90deg,var(--cyan),var(--violet));padding:12px 22px;border-radius:999px;text-decoration:none;transition:box-shadow .25s,transform .25s}
+.btn:hover{box-shadow:0 0 28px rgba(34,211,238,.45);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,.tab:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.hero{position:relative;padding:110px 0 100px;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:56px 56px;opacity:.35;mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 50% 30%,#000 20%,transparent 75%)}
+.orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;animation:float 14s ease-in-out infinite}
+.o1{width:380px;height:380px;background:var(--violet);top:-90px;left:-60px}
+.o2{width:320px;height:320px;background:var(--cyan);bottom:-90px;right:-40px;animation-delay:-6s}
+@keyframes float{50%{transform:translate(40px,30px)}}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(40px,7vw,86px);line-height:1.02;letter-spacing:-2px;margin:14px 0 20px;max-width:15ch}
+.grad{background:linear-gradient(90deg,var(--cyan),var(--violet),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:20px;color:var(--muted);max-width:52ch;margin-bottom:30px}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:44px}
+.chip{border:1px solid var(--line);background:rgba(14,21,38,.7);padding:7px 14px;border-radius:999px;font-size:13px;color:var(--muted)}
+section{padding:84px 0}
+h2{font-size:clamp(28px,4.4vw,46px);line-height:1.1;letter-spacing:-1px;margin:8px 0 12px}
+.sub{color:var(--muted);max-width:60ch;margin-bottom:38px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:linear-gradient(180deg,var(--panel),#0a1020);border:1px solid var(--line);border-radius:16px;padding:26px;transition:border-color .25s,box-shadow .25s,transform .25s}
+.card:hover{border-color:var(--cyan);box-shadow:0 0 30px rgba(34,211,238,.12);transform:translateY(-3px)}
+.ico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:22px;background:rgba(34,211,238,.1);border:1px solid rgba(34,211,238,.35);margin-bottom:14px}
+.card h3{font-size:19px;margin-bottom:6px}
+.card p{color:var(--muted);font-size:15px}
+.soon{display:inline-block;margin-top:12px;font-size:12px;color:var(--pink);border:1px solid rgba(244,114,182,.4);padding:2px 10px;border-radius:99px}
+.tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+.tab{background:var(--panel);color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:9px 18px;font:600 14px inherit;font-family:inherit;cursor:pointer}
+.tab[aria-pressed=true]{color:#04121a;background:var(--cyan);border-color:var(--cyan)}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.tpl{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;transition:transform .25s,border-color .25s}
+.tpl:hover{transform:translateY(-4px);border-color:var(--violet)}
+.mock{border-radius:10px;overflow:hidden;border:1px solid var(--line);background:#fff}
+.bar{display:flex;gap:5px;padding:7px 9px;background:#e7ebf3}
+.bar i{width:8px;height:8px;border-radius:50%;background:#b9c2d4}
+.scr{padding:14px 14px 16px;background:linear-gradient(160deg,var(--a),var(--b));color:#fff;min-height:150px}
+.scr .nv{height:6px;width:50%;background:rgba(255,255,255,.55);border-radius:3px;margin-bottom:14px}
+.scr .h{font-weight:800;font-size:17px;line-height:1.15;margin-bottom:10px;max-width:14ch}
+.scr .bt{display:inline-block;background:#fff;color:#111;font-size:11px;font-weight:700;padding:5px 11px;border-radius:99px}
+.scr .bl{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}
+.scr .bl b{height:26px;background:rgba(255,255,255,.22);border-radius:5px}
+.tpl h3{font-size:16px;margin:12px 0 2px}
+.tpl .cat{font-size:13px;color:var(--muted)}
+.tpl .btn{margin-top:12px;font-size:13px;padding:8px 16px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;border-left:2px solid var(--cyan);padding:4px 0 4px 18px}
+.steps li::before{content:"0" counter(s);font-family:ui-monospace,Consolas,monospace;color:var(--cyan);font-size:13px}
+.steps h3{font-size:18px;margin:2px 0}
+.steps p{color:var(--muted);font-size:15px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:8px;color:var(--muted)}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{display:grid;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px}
+label{display:grid;gap:5px;font-size:14px;font-weight:600}
+input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid var(--line);background:#0a1020;color:var(--text);font:inherit}
+.note{font-size:13px;color:var(--muted);min-height:18px}
+footer{border-top:1px solid var(--line);padding:30px 0;color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.tpl .row2{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.tpl .row2 .btn{margin-top:0}
+dialog{width:min(1100px,96vw);height:90vh;border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:0;color:var(--text);overflow:hidden}
+dialog::backdrop{background:rgba(0,0,0,.75)}
+.dh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 14px;height:58px;flex-wrap:wrap}
+.dh strong{font-size:15px}.dh .row{gap:8px}
+.dh .btn{font-size:13px;padding:7px 14px}
+dialog iframe{display:block;width:100%;height:calc(100% - 58px);border:0;background:#fff}
+@media(max-width:780px){nav{display:none}.cgrid{grid-template-columns:1fr}.hero{padding:70px 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<script type="text/plain" id="tcss">
+:root{--a:#0e7490;--b:#14b8a6;--ink:#14213a;--mut:#5b6882;--line:#e1e6ef;--bg:#f6f8fc}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.top{background:#070b16;color:#c8d4ee;font-size:13px;text-align:center;padding:8px 12px;position:sticky;top:0;z-index:30}
+.top a{color:#22d3ee}
+header{position:sticky;top:34px;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:14px;height:62px}
+.brand{font-weight:800;font-size:20px;text-decoration:none;color:var(--a)}
+nav{display:flex;gap:20px;font-size:15px;color:var(--mut)}
+nav a{text-decoration:none}
+.btn{display:inline-block;border:0;cursor:pointer;font:700 15px inherit;font-family:inherit;background:var(--a);color:#fff;padding:12px 22px;border-radius:999px;text-decoration:none}
+.btn.w{background:#fff;color:#111}
+.btn.o{background:transparent;color:#fff;border:2px solid #fff}
+.btn:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #111;outline-offset:2px}
+.hero{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;padding:90px 0}
+.hero h1{font-size:clamp(36px,6vw,66px);line-height:1.04;letter-spacing:-1.5px;max-width:15ch;margin-bottom:14px}
+.hero p{font-size:19px;max-width:48ch;opacity:.93;margin-bottom:26px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+section{padding:70px 0}
+.alt{background:var(--bg)}
+h2{font-size:clamp(26px,4vw,38px);line-height:1.12;margin-bottom:8px}
+.sub{color:var(--mut);margin-bottom:28px;max-width:56ch}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.c{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px}
+.alt .c{background:#fff}
+.c .i{font-size:28px;margin-bottom:8px}
+.c h3{font-size:18px;margin-bottom:4px}
+.c p{color:var(--mut);font-size:15px}
+.c .k{color:var(--a);font-weight:800;font-size:22px}
+.c .m{color:var(--mut);font-size:14px}
+.num{width:36px;height:36px;border-radius:50%;background:var(--a);color:#fff;display:grid;place-items:center;font-weight:700;margin-bottom:10px}
+details{border-bottom:1px solid var(--line);padding:15px 0}
+summary{cursor:pointer;font-weight:600}
+details p{color:var(--mut);margin-top:8px}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+form{display:grid;gap:12px}
+label{display:grid;gap:4px;font-size:14px;font-weight:600}
+input,textarea{padding:12px;border:1px solid #b6c0d3;border-radius:8px;font:inherit;width:100%}
+.note{min-height:20px;font-size:14px;color:var(--a);font-weight:600}
+footer{background:var(--ink);color:#c3cde0;padding:30px 0;font-size:14px}
+@media(max-width:760px){nav{display:none}.cg{grid-template-columns:1fr}.hero{padding:60px 0}}
+</script>
+<header><div class="wrap">
+<a class="logo" href="#top" aria-label="Vanswami home">
+<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient></defs><path d="M3 5l12 21L27 5" fill="none" stroke="url(#g)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="15" cy="26" r="2.2" fill="#f472b6"/></svg>
+VANSWAMI</a>
+<nav><a href="#services">Services</a><a href="#templates">Templates</a><a href="#process">Process</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Start a project</a>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="orb o1"></div><div class="orb o2"></div><div class="wrap">
+<span class="mono">Digital and IT solutions</span>
+<h1>Technology built for <span class="grad">what’s next.</span></h1>
+<p>Vanswami designs websites, automation and software for growing businesses in India and around the world, with clear pricing and reliable delivery.</p>
+<div class="row"><a class="btn" href="#templates">Explore templates</a><a class="btn ghost" href="#services">Our services</a></div>
+<div class="chips"><span class="chip">Websites</span><span class="chip">Lead systems</span><span class="chip">AI automation</span><span class="chip">Custom software</span><span class="chip">IT support</span></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<span class="mono">What we do</span>
+<h2>One partner for your digital growth</h2>
+<p class="sub">Start with a website and add more as your business grows.</p>
+<div class="cards">
+<div class="card"><div class="ico" aria-hidden="true">🖥️</div><h3>Websites and web apps</h3><p>Fast, mobile-ready websites and simple web apps that make a strong first impression.</p></div>
+<div class="card"><div class="ico" aria-hidden="true">📞</div><h3>Lead capture and booking</h3><p>Contact forms, click-to-call, booking links and follow-ups so enquiries don’t go cold.</p></div>
+<div class="card"><div class="ico" aria-hidden="true">🤖</div><h3>AI and workflow automation</h3><p>Automate replies, data entry and repeat tasks so your team saves hours every week.</p><span class="soon">Growing service</span></div>
+<div class="card"><div class="ico" aria-hidden="true">📱</div><h3>Custom software and apps</h3><p>Tools built around how your business actually works, from dashboards to internal systems.</p><span class="soon">Growing service</span></div>
+<div class="card"><div class="ico" aria-hidden="true">🛡️</div><h3>Care and IT support</h3><p>Updates, fixes, backups and monitoring each month, so your systems keep running.</p></div>
+<div class="card"><div class="ico" aria-hidden="true">🎯</div><h3>Digital presence</h3><p>Google Business setup, clean branding and a consistent look across your online channels.</p></div>
+</div>
+</div></section>
+
+<section id="templates"><div class="wrap">
+<span class="mono">Template library</span>
+<h2>Start from a design that fits your business</h2>
+<p class="sub">Concept designs we can customize with your brand, content and services. Pick one and we’ll build it.</p>
+<div class="tabs" id="tabs" role="group" aria-label="Filter templates"></div>
+<div class="tgrid" id="tgrid"></div>
+</div></section>
+
+<section id="process"><div class="wrap">
+<span class="mono">How it works</span>
+<h2>Simple from start to launch</h2>
+<ol class="steps" style="margin-top:30px">
+<li><h3>Discover</h3><p>A short call to understand your business, customers and goals.</p></li>
+<li><h3>Design</h3><p>We send a homepage mockup so you can see the direction early.</p></li>
+<li><h3>Build</h3><p>We build and test it, with a set number of revision rounds.</p></li>
+<li><h3>Launch and support</h3><p>We go live, hand over what you own, and stay available for care.</p></li>
+</ol>
+</div></section>
+
+<section id="faq"><div class="wrap" style="max-width:800px">
+<span class="mono">FAQ</span>
+<h2>Questions we hear often</h2>
+<details><summary>How long does a website take?</summary><p>Most small business sites take one to three weeks, depending on pages and how quickly content arrives.</p></details>
+<details><summary>How much does it cost?</summary><p>It depends on pages and features. Contact us for a clear quote with no hidden charges.</p></details>
+<details><summary>Do I own my website and domain?</summary><p>Yes. Your domain and hosting stay in your name.</p></details>
+<details><summary>Can I change a template’s colors and content?</summary><p>Yes. Every template is customized with your brand, text and images.</p></details>
+<details><summary>Do you work with international clients?</summary><p>Yes. We are based in India and work with clients across time zones, in clear written English.</p></details>
+<details><summary>How does payment work?</summary><p>We usually take a deposit to begin and the balance at launch. Terms are written down before we start.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap cgrid">
+<div>
+<span class="mono">Contact</span>
+<h2>Tell us what you’re building</h2>
+<p class="sub">Choose a template or a service, and send us a few details. Your message opens in Gmail, ready to send to us. We reply within one business day.</p>
+<p><strong>Email:</strong> <a href="mailto:vanswami.group@gmail.com">vanswami.group@gmail.com</a></p>
+<p><strong>Based in:</strong> India · Working worldwide</p>
+</div>
+<form id="cf">
+<label>Your name<input id="n" required></label>
+<label>Email<input id="e" type="email" required></label>
+<label>I’m interested in<select id="i"></select></label>
+<label>Message<textarea id="m" rows="4"></textarea></label>
+<button class="btn" type="submit">Send via Gmail</button><button class="btn ghost" id="mt" type="button">Use my email app instead</button>
+<p class="note" id="note" role="status"></p>
+</form>
+</div></section>
+</main>
+
+<dialog id="pv" aria-label="Template preview"><div class="dh"><strong id="pvt"></strong><div class="row"><a class="btn ghost" id="pvo" target="_blank" rel="noopener" href="#">Open in new tab</a><button class="btn" id="pvu" type="button">Use this template</button><button class="btn ghost" id="pvc" type="button">Close</button></div></div><iframe id="pvf" title="Template website preview"></iframe></dialog>
+<footer><div class="wrap"><span>© Vanswami. All rights reserved.</span><span>Template designs are concept samples.</span></div></footer>
+
+<script>
+var TP=[
+['Clinics','CareLight Clinic','#0e7490','#14b8a6','Care that feels calm','Gentle, professional care for you and your family.','Book a visit'],
+['Clinics','Glow Dental Studio','#4f46e5','#06b6d4','Smile with confidence','Modern dental care in a relaxed, friendly setting.','Book online'],
+['Real estate','Harbor & Pine Realty','#0f766e','#1e3a5f','Find your place','Local guidance for buyers and sellers, with fast replies.','View listings'],
+['Real estate','Summit Homes','#1e293b','#f97316','Sell faster. Buy smarter.','A local team that prices honestly and keeps you informed.','Free valuation'],
+['Roofing','TopGuard Roofing','#1d4ed8','#0f172a','Roofs built to last','Repairs and replacements with clear, written quotes.','Get a quote'],
+['Roofing','Ridgeline Roofers','#7c2d12','#ea580c','Storm damage fixed fast','Quick inspections and dependable repairs when you need them.','Call now'],
+['Cafés','Ember & Oak Café','#78350f','#d97706','Coffee, slowly made','Small-batch coffee and fresh bakes in a warm, quiet space.','See the menu'],
+['Cafés','Bean Orbit Coffee','#581c87','#ec4899','Fuel your orbit','Great coffee, fast service and a place to work or meet.','Order ahead'],
+['Other businesses','Atlas Consulting','#0f172a','#6366f1','Strategy that moves','Practical advice and steady delivery for growing teams.','Book a call'],
+['Other businesses','Nova Fitness','#be123c','#7c3aed','Train. Grow. Repeat.','Coaching and classes for every level, in a supportive community.','Join today']];
+var DP={
+'Clinics':{n:['Services',[['🩺','General care','Check-ups and everyday care for the whole family.'],['🧪','Diagnostics','On-site tests with quick, clear results.'],['📅','Easy booking','Pick a time online and get a reminder.']]],s:['Our specialists','Sample profiles. Replace with your real team.',[['Dr. A. Sharma','General physician','Mon–Sat'],['Dr. R. Mehta','Pediatrics','Tue–Sun'],['Dr. S. Khan','Dental care','Mon–Fri']],'p'],q:'Do I need an appointment?'},
+'Real estate':{n:['What we do',[['🏡','Buy','Homes matched to your budget and area.'],['🔑','Sell','Pricing and marketing built on recent sales.'],['📊','Valuation','A free estimate of what your home is worth.']]],s:['Featured listings','Sample homes for demonstration.',[['$549,000','3 bd · 2 ba','Harbor District'],['$725,000','4 bd · 3 ba','Pine Ridge'],['$389,000','2 bd · 1 ba','Old Town']],'p'],q:'How quickly will you reply to an enquiry?'},
+'Roofing':{n:['Services',[['🔧','Repairs','Leaks and storm damage fixed fast.'],['🏠','Replacement','Full roof installs with clear written quotes.'],['🔍','Inspections','A checked report with photos.']]],s:['How a project goes','Three clear steps from first call to finished roof.',[['1','Free inspection','We check your roof and explain the options.'],['2','Clear quote','A written price before any work starts.'],['3','Clean install','We finish on schedule and tidy up.']],'s'],q:'Do you offer free quotes?'},
+'Cafés':{n:['Why people come',[['☕','Fresh coffee','Roasted in small batches, made to order.'],['🥐','Baked daily','Pastries and sandwiches from the morning oven.'],['🪴','A calm space','Free Wi‑Fi and room to work or meet.']]],s:['Menu favorites','Sample items and prices.',[['Flat white','$4.50','Double shot, silky milk'],['Almond croissant','$4.00','Baked every morning'],['Cold brew','$5.00','Steeped for 18 hours']],'p'],q:'Do you take reservations?'},
+'Other businesses':{n:['What we offer',[['💡','Strategy','A clear plan built around your goals.'],['⚙️','Delivery','We run the work and keep you updated.'],['📈','Results','Regular reports on what is working.']]],s:['Packages','Sample packages. Replace with your real offers.',[['Starter','Sample price','Best for getting going'],['Growth','Sample price','For teams ready to scale'],['Custom','Let’s talk','Built around your needs']],'p'],q:'How do I get started?'}};
+
+function cardsH(a){return a.map(function(x){return '<div class="c"><div class="i">'+x[0]+'</div><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div>';}).join('');}
+function spH(s){return s[3]==='s'?s[2].map(function(x){return '<div class="c"><div class="num">'+x[0]+'</div><h3>'+x[1]+'</h3><p>'+x[2]+'</p></div>';}).join(''):s[2].map(function(x){return '<div class="c"><div class="k">'+x[0]+'</div><h3>'+x[1]+'</h3><p class="m">'+x[2]+'</p></div>';}).join('');}
+function pageHTML(i){var t=TP[i],d=DP[t[0]];
+var body='<div class="top">Concept template by Vanswami. Names and details are samples. Your version will use your brand, content and photos.</div>'+
+'<header><div class="wrap"><a class="brand" href="#top">'+t[1]+'</a><nav><a href="#services">'+d.n[0]+'</a><a href="#more">'+d.s[0]+'</a><a href="#about">About</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav><a class="btn" href="#contact">'+t[6]+'</a></div></header>'+
+'<main id="top"><div class="hero"><div class="wrap"><h1>'+t[4]+'</h1><p>'+t[5]+'</p><div class="row"><a class="btn w" href="#contact">'+t[6]+'</a><a class="btn o" href="#services">Learn more</a></div></div></div>'+
+'<section id="services"><div class="wrap"><h2>'+d.n[0]+'</h2><p class="sub">Replace this section with your real services.</p><div class="g">'+cardsH(d.n[1])+'</div></div></section>'+
+'<section id="more" class="alt"><div class="wrap"><h2>'+d.s[0]+'</h2><p class="sub">'+d.s[1]+'</p><div class="g">'+spH(d.s)+'</div></div></section>'+
+'<section id="about"><div class="wrap" style="max-width:760px"><h2>About '+t[1]+'</h2><p class="sub" style="max-width:none">This is sample text. Tell your story here: who you are, how long you have served your community, and what makes your work different. A short, honest paragraph builds more trust than a long one.</p></div></section>'+
+'<section id="faq" class="alt"><div class="wrap" style="max-width:760px"><h2>Common questions</h2><details><summary>'+d.q+'</summary><p>Sample answer. Replace with your own.</p></details><details><summary>How do I contact you?</summary><p>Use the form below, call, or send an email. We reply within one business day.</p></details><details><summary>Where are you located?</summary><p>Sample answer. Add your address, service area and opening hours.</p></details></div></section>'+
+'<section id="contact"><div class="wrap cg"><div><h2>Get in touch</h2><p class="sub">Send a message and we\u2019ll get back to you.</p><p><strong>Phone:</strong> (555) 010-0123</p><p><strong>Email:</strong> hello@example.com</p><p><strong>Hours:</strong> Mon\u2013Sat, 9am\u20136pm</p></div>'+
+'<form onsubmit="event.preventDefault();this.querySelector(&#39;.note&#39;).textContent=&#39;Demo only: on a live site, this would be sent to the business.&#39;"><label>Name<input required></label><label>Email<input type="email" required></label><label>Message<textarea rows="4"></textarea></label><button class="btn" type="submit">Send message</button><p class="note" role="status"></p></form></div></section></main>'+
+'<footer><div class="wrap">'+t[1]+' \u00b7 Concept template by Vanswami \u00b7 The form in this preview does not send data.</div></footer>';
+return '<!DOCTYPE html><html lang="en" style="--a:'+t[2]+';--b:'+t[3]+'"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>'+t[1]+' | Template Preview</title><style>'+document.getElementById('tcss').textContent+'</style></head><body>'+body+'</body></html>';}
+var EMAIL='vanswami.group@gmail.com';
+var T=[
+['Clinics','CareLight Clinic','#0e7490','#14b8a6','Care that feels calm','Book a visit'],
+['Clinics','Glow Dental Studio','#4f46e5','#06b6d4','Smile with confidence','Book online'],
+['Real estate','Harbor & Pine Realty','#0f766e','#1e3a5f','Find your place','View listings'],
+['Real estate','Summit Homes','#1e293b','#f97316','Sell faster. Buy smarter.','Free valuation'],
+['Roofing','TopGuard Roofing','#1d4ed8','#0f172a','Roofs built to last','Get a quote'],
+['Roofing','Ridgeline Roofers','#7c2d12','#ea580c','Storm damage fixed fast','Call now'],
+['Cafés','Ember & Oak Café','#78350f','#d97706','Coffee, slowly made','See the menu'],
+['Cafés','Bean Orbit Coffee','#581c87','#ec4899','Fuel your orbit','Order ahead'],
+['Other businesses','Atlas Consulting','#0f172a','#6366f1','Strategy that moves','Book a call'],
+['Other businesses','Nova Fitness','#be123c','#7c3aed','Train. Grow. Repeat.','Join today']
+];
+var cats=['All'].concat(T.map(function(t){return t[0];}).filter(function(c,i,a){return a.indexOf(c)===i;}));
+var cur='All',tabs=document.getElementById('tabs'),grid=document.getElementById('tgrid'),sel=document.getElementById('i');
+function tabsRender(){tabs.innerHTML=cats.map(function(c){return '<button class="tab" aria-pressed="'+(c===cur)+'" data-c="'+c+'">'+c+'</button>';}).join('');}
+function gridRender(){grid.innerHTML=T.filter(function(t){return cur==='All'||t[0]===cur;}).map(function(t){
+return '<article class="tpl"><div class="mock"><div class="bar"><i></i><i></i><i></i></div><div class="scr" style="--a:'+t[2]+';--b:'+t[3]+'"><div class="nv"></div><div class="h">'+t[4]+'</div><span class="bt">'+t[5]+'</span><div class="bl"><b></b><b></b><b></b></div></div></div><h3>'+t[1]+'</h3><p class="cat">'+t[0]+' · Concept design</p><div class="row2"><button class="btn" data-p="'+T.indexOf(t)+'">Preview website</button><button class="btn ghost" data-t="'+t[1]+'">Use this template</button></div></article>';}).join('');}
+tabs.addEventListener('click',function(e){var c=e.target.getAttribute('data-c');if(c){cur=c;tabsRender();gridRender();}});
+var pv=document.getElementById('pv'),ci=0;
+function openTab(i){var b=new Blob([pageHTML(i)],{type:'text/html'});window.open(URL.createObjectURL(b),'_blank');}
+function openPv(i){ci=i;document.getElementById('pvt').textContent=T[i][1]+' (concept template)';document.getElementById('pvf').srcdoc=pageHTML(i);if(pv.showModal){pv.showModal();}else{openTab(i);}}
+document.getElementById('pvo').addEventListener('click',function(e){e.preventDefault();openTab(ci);});
+document.getElementById('pvc').addEventListener('click',function(){pv.close();});
+document.getElementById('pvu').addEventListener('click',function(){pv.close();sel.value='Template: '+T[ci][1];document.getElementById('contact').scrollIntoView();});
+pv.addEventListener('close',function(){document.getElementById('pvf').srcdoc='';});
+grid.addEventListener('click',function(e){var p=e.target.getAttribute('data-p');if(p!==null){openPv(+p);return;}var t=e.target.getAttribute('data-t');if(t){sel.value='Template: '+t;document.getElementById('contact').scrollIntoView();document.getElementById('n').focus({preventScroll:true});}});
+var opts=['Websites and web apps','Lead capture and booking','AI and workflow automation','Custom software and apps','Care and IT support','Something else'].concat(T.map(function(t){return 'Template: '+t[1];}));
+sel.innerHTML=opts.map(function(o){return '<option>'+o+'</option>';}).join('');
+tabsRender();gridRender();
+function enquiry(){var f=document.getElementById('cf');if(!f.reportValidity())return null;
+var body='Name: '+document.getElementById('n').value+'\nEmail: '+document.getElementById('e').value+'\nInterested in: '+sel.value+'\n\n'+document.getElementById('m').value;
+return {su:'Vanswami enquiry: '+sel.value,body:body};}
+document.getElementById('cf').addEventListener('submit',function(e){e.preventDefault();var q=enquiry();if(!q)return;
+document.getElementById('note').textContent='Opening Gmail with your message ready to send...';
+window.open('https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(EMAIL)+'&su='+encodeURIComponent(q.su)+'&body='+encodeURIComponent(q.body),'_blank');});
+document.getElementById('mt').addEventListener('click',function(){var q=enquiry();if(!q)return;
+document.getElementById('note').textContent='Opening your email app...';
+location.href='mailto:'+EMAIL+'?subject='+encodeURIComponent(q.su)+'&body='+encodeURIComponent(q.body);});
+</script>
+</body>
+</html>
